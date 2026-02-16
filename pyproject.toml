@@ -1,0 +1,22 @@
+[project]
+name = "ai-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastmcp>=2.14.5",
+    "graphviz>=0.21",
+    "mcp[cli]>=1.26.0",
+    "openai>=2.21.0",
+    "openai-agents>=0.9.0",
+    "pydantic>=2.12.5",
+]
+
+[tool.uv.workspace]
+members = [
+    "3-1",
+    "3-2",
+    "3-3",
+    "3-4",
+]

@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+*.env
+
+# Key files
+*key.txt
+*secret.txt
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Graphviz output
+*.png
+*.pdf
