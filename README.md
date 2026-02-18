@@ -12,7 +12,7 @@
 - Streaming 串流回應
 - Lifecycle Hooks 監控機制
 
-本專案不是單純閱讀筆記，而是從 Protocol 層、Framework 層到 System Design 層的完整動手實驗。
+從 Protocol 層、Framework 層到 System Design 層的完整動手實驗。
 
 ---
 
